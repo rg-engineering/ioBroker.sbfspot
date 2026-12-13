@@ -24,7 +24,7 @@
     "@iobroker/adapter-core": "^3.4.3",
     "axios": "^1.22.0",
     "better-sqlite3": "^12.11.1",
-    "mysql2": "^3.25.0",
+    "mysql2": "^3.26.1",
     "suncalc2": "^1.8.1"
   },
   "devDependencies": {
