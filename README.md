@@ -48,9 +48,9 @@ in /opt/iobroker/node_modules/iobroker.sbfspot/lib/scripts you can find a script
 
 ## known issues
 
+Attention: the widgets for vis1 will be deprecated in future releases. Please use vis2 widgets instead.
 
-
-* please create issues at [github](https://github.com/rg-engineering/ioBroker.sbfspot/issues) if you find bugs or whish new features
+* please create issues at [github](https://github.com/rg-engineering/ioBroker.sbfspot/issues) if you find bugs or wish new features
 
 ## Changelog
 

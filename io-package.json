@@ -16,7 +16,6 @@
         "uk": "зниження рівня better-sql через відомі проблеми, особливо в середовищах Windows",
         "zh-cn": "由于已知问题，尤其是在 Windows 环境中，better-sql 的降级"
       },
-
       "5.0.7": {
         "en": "Adapter requires node.js >= 22 now\nupdate dependencies\nchanges based on adapter checker",
         "de": "Der Adapter benötigt jetzt Node.js >= 22.\nAbhängigkeiten aktualisieren\nÄnderungen basierend auf der Adapterprüfung",
@@ -142,6 +141,46 @@
       "config": "json"
     },
     "messages": [
+      {
+        "condition": {
+          "operand": "and",
+          "rules": [
+            "oldVersion<5.0.10",
+            "newVersion>=5.0.10"
+          ]
+        },
+        "title": {
+          "en": "widgets for vis1 will be deprecated",
+          "de": "Widgets für vis1 werden nicht mehr unterstützt",
+          "ru": "виджеты для vis1 будут устаревшими",
+          "pt": "widgets para vis1 serão obsoletos",
+          "nl": "widgets voor vis1 worden beëindigd",
+          "fr": "les widgets pour vis1 seront obsolètes",
+          "it": "i widget per vis1 saranno deprecati",
+          "es": "Los widgets para vis1 quedarán obsoletos.",
+          "pl": "widżety dla vis1 będą przestarzałe",
+          "uk": "віджети для vis1 будуть припинені",
+          "zh-cn": "vis1 的小部件将被弃用"
+        },
+        "text": {
+          "en": "widgets for vis1 will be deprecated soon. Please consider using vis2 widgets instead.",
+          "de": "Widgets für vis1 werden bald veraltet sein. Bitte erwägen Sie stattdessen die Verwendung von vis2-Widgets.",
+          "ru": "виджеты для vis1 скоро устареют. Вместо этого рассмотрите возможность использования виджетов vis2.",
+          "pt": "widgets para vis1 serão descontinuados em breve. Por favor, considere usar widgets vis2.",
+          "nl": "widgets voor vis1 worden binnenkort beëindigd. Overweeg alstublieft om in plaats daarvan vis2-widgets te gebruiken.",
+          "fr": "les widgets pour vis1 seront bientôt obsolètes. Veuillez plutôt envisager d'utiliser les widgets vis2.",
+          "it": "i widget per vis1 saranno presto deprecati. Ti consigliamo di utilizzare invece i widget vis2.",
+          "es": "Los widgets para vis1 quedarán obsoletos pronto. Considere usar widgets vis2 en su lugar.",
+          "pl": "widżety dla vis1 wkrótce staną się przestarzałe. Zamiast tego rozważ użycie widżetów vis2.",
+          "uk": "Віджети для vis1 незабаром припиняться. Будь ласка, подумайте про використання замість них віджетів vis2.",
+          "zh-cn": "vis1 的小部件将很快被弃用。请考虑改用 vis2 小部件。"
+        },
+        "level": "warn",
+        "buttons": [
+          "agree",
+          "cancel"
+        ]
+      },
       {
         "condition": {
           "operand": "and",
