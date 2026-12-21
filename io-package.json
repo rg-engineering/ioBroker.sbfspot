@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "sbfspot",
-    "version": "5.0.10",
+    "version": "5.0.11",
     "news": {
+      "5.0.11": {
+        "en": "update dependencies\nsee issue #641: icon format changed\nsee issue #660: fixed wrong time format in sqlite queries in DB_CalcHistory_Today",
+        "de": "Abhängigkeiten updaten\nsiehe Ausgabe #641: Iconformat geändert\nsiehe Ausgabe #660: Falsches Zeitformat in SQLite-Abfragen in DB_CalcHistory_Today behoben",
+        "ru": "обновить зависимости\nсм. выпуск #641: формат значков изменен\nсм. проблему #660: исправлен неправильный формат времени в запросах sqlite в db_Calchistory_today",
+        "pt": "atualizar dependências\nveja #641: o formato do ícone mudou\nveja o problema #660: corrigiu o formato de hora em sqlite em DB_Calchistory_Today",
+        "nl": "afhankelijkheden bijwerken\nzie probleem #641: de indeling van het pictogram is gewijzigd\nzie probleem #660: verkeerde tijdnotatie opgelost in sqlite-query's in db_CalchIstory_today",
+        "fr": "mettre à jour les dépendances\nvoir numéro #641 : Icône modifiée\nvoir problème #660 : correction du mauvais format d'heure dans SQLite dans DB_CalChistory_Today",
+        "it": "aggiorna dipendenze\nvedi numero #641: icona cambiata\nnumero #660: corretto l'ora errata nelle query sqlite in DB_CalchHistory_Today",
+        "es": "actualizar dependencias\nver número #641: cambio de formato de icono\nver número #660: Se corrigió un formato de hora incorrecto en SQlite en DB_Calchistory_Today",
+        "pl": "aktualizuj zależności\nzobacz problem #641: zmieniono format ikony\nzobacz problem #660: naprawiono nieprawidłowy format czasu w zapytaniach sqlite w DB_Calchistory_today",
+        "uk": "оновлення залежностей\nдив. випуск #641: формат піктограми змінено\nдив. Проблему #660: виправлено неправильний формат часу у запитах sqlite у DB_CalchHistory_Today",
+        "zh-cn": "更新依赖关系\n参见问题 #641：图标格式已更改\n参见问题 #660：修复了 db_calchistory_Today 中 sqlite 查询中的错误时间格式"
+      },
       "5.0.10": {
         "en": "downgrade of better-sql due to known issues especially in Windows environments",
         "de": "Downgrade von Better-SQL aufgrund bekannter Probleme vor allem unter Windows",

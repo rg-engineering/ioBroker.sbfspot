@@ -58,7 +58,7 @@ Attention: the widgets for vis1 will be deprecated in future releases. Please us
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 5.0.11 (2026-12-21)
 * (René) update dependencies
 * (René) see issue #641: icon format changed
 * (René) see issue #660: fixed wrong time format in sqlite queries in DB_CalcHistory_Today
@@ -76,9 +76,6 @@ Attention: the widgets for vis1 will be deprecated in future releases. Please us
 
 ### 5.0.6 (2026-04-06)
 * (René) changes based on adapter checker
-
-### 5.0.5 (2026-03-17)
-* (René) update dependencies + changes based on adapter checker
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

@@ -1,6 +1,6 @@
 {
   "name": "iobroker.sbfspot",
-  "version": "5.0.10",
+  "version": "5.0.11",
   "description": "sbfspot (SMA inverter) Adapter",
   "author": {
     "name": "René G.",

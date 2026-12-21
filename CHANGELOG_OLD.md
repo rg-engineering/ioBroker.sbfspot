@@ -1,8 +1,10 @@
 # Older changes
+## 5.0.5 (2026-03-17)
+* (René) update dependencies + changes based on adapter checker
+
+
 ## 5.0.4 (2025-10-26)
 * (René) bug fix sentry
-
-
 
 ## 5.0.3 (2025-10-21)
 * (René) see issue #510: read interval minimum reduced to 1 minute
