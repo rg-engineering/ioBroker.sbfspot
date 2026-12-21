@@ -60,6 +60,8 @@ Attention: the widgets for vis1 will be deprecated in future releases. Please us
 -->
 ### **WORK IN PROGRESS**
 * (René) update dependencies
+* (René) see issue #641: icon format changed
+* (René) see issue #660: fixed wrong time format in sqlite queries in DB_CalcHistory_Today
 
 ### 5.0.10 (2026-09-12)
 * (René) downgrade of better-sql due to known issues especially in Windows environments

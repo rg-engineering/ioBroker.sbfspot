@@ -852,7 +852,13 @@ async function DB_CalcHistory_Today(serial) {
         if (adapter.config.databasetype == "mySQL" || adapter.config.databasetype == "MariaDB") {
             query = "SELECT from_unixtime(TimeStamp, '%H:%i') as time, Max(`EToday`) as ertrag FROM `SpotData` WHERE `Serial` = '" + serial + "' AND TimeStamp>= " + datefrom.getTime() / 1000 + " AND TimeStamp<= " + dateto.getTime() / 1000 + " Group By from_unixtime(TimeStamp, '%H:%i')";
         } else {
-            query = "SELECT strftime('%H:%m', datetime(TimeStamp, 'unixepoch')) as time, Max(`EToday`) as ertrag FROM `SpotData` WHERE `Serial` = '" + serial + "' AND TimeStamp>= " + datefrom.getTime() / 1000 + " AND TimeStamp<= " + dateto.getTime() / 1000 + " Group By strftime('%H-%m', datetime(TimeStamp, 'unixepoch'))";
+
+            //
+            query = "SELECT strftime('%H:%M', datetime(TimeStamp, 'unixepoch')) as time, Max(`EToday`) as ertrag FROM `SpotData` WHERE `Serial` = '" + serial + "' AND TimeStamp>= " + datefrom.getTime() / 1000 + " AND TimeStamp<= " + dateto.getTime() / 1000 + " Group By strftime('%H-%M', datetime(TimeStamp, 'unixepoch'))";
+
+            //query = "SELECT strftime('%H', datetime(TimeStamp, 'unixepoch')) || ':00' as time, Max(EToday) as ertrag FROM SpotData WHERE Serial= '" + serial + "' AND TimeStamp>= " + datefrom.getTime() / 1000 + " AND TimeStamp<= " + dateto.getTime() / 1000 + " Group By strftime('%H', datetime(TimeStamp, 'unixepoch'))";
+
+            //query = "SELECT strftime('%H', datetime(TimeStamp, 'unixepoch')) || ':' || substr('0' || (CAST(strftime('%M', datetime(TimeStamp, 'unixepoch')) AS INTEGER) / 15 * 15), -2) as time, Max(EToday) as ertrag FROM SpotData WHERE Serial= '" + serial + "' AND TimeStamp>= " + datefrom.getTime() / 1000 + " AND TimeStamp<= " + dateto.getTime() / 1000 + " Group By strftime('%H', datetime(TimeStamp, 'unixepoch')), CAST(strftime('%M', datetime(TimeStamp, 'unixepoch')) AS INTEGER) / 15";
         }
         retRows = await DB_Query(query);
     } catch (e) {
