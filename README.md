@@ -82,7 +82,7 @@ Attention: the widgets for vis1 will be deprecated in future releases. Please us
 ## License
 MIT License
 
-Copyright (c) 2017-2026 René G. <info@rg-engineering.eu>
+Copyright (c) 2017-2027 René G. <info@rg-engineering.eu>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
